@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav-Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Backdrop overlay for mobile menu -->
+   <div class="menu-backdrop"></div>
+
+   <nav>
+    <div class="navbar">
+      <a href="#" class="logo">DashBoard | Web Dev, Project 1</a>
+
+      <ul class="nav-links">
+        <li><a href="home">Home</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="services">Services</a></li>
+        <li><a href="portfolio">Portfolio</a></li>
+        <li><a href="contact">Contact</a></li>
+      </ul>
+
+    <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </div>
+   </nav>
+
+   <div class="content">
+    <h1>Glass Navigation Bar Tutorial</h1>
+    <p>Learn how to create preium glass-effect navbar with HTML, CSS, and JavaScript.
+        This responsive design features a frosted glass appearence, smooth animations, and
+        works perfectly on all devices. Try resizing you browser to see the mobile menu in action!
+    </p>
+
+    <footer>
+     <p>Copyright© 2026 Matthew J Jeftha | All rights reserved | South Africa</p>
+    </footer>
+   </div>
+
+    <script>
+    const navLinks = document.querySelector('.nav-links');
+    const menuBackdrop = document.querySelector('.menu-backdrop');
+
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        menuBackdrop.classList.toggle('active');
+    });
+
+    //Close menu when clicking on backdrop
+    menuBackdrop.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuBackdrop.classList.remove('active');
+    });
+
+    //Close menu when clicking on a link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            menuBackdrop.classList.remove('active');
+        });
+    });
+     </script>
+</body>
+</html>
